@@ -1,0 +1,27 @@
+rows 379418; base rate win/(win+loss) 0.497; time share 57.4%
+schools alone in the D1 direction (d1_s20>0), first per pair-day: 
+  E1: n=4061 win=0.502 gross=-0.05
+  E2: n=6907 win=0.484 gross=-0.41
+  E3: n=4419 win=0.509 gross=+0.26
+  E4: n=6006 win=0.522 gross=+0.43
+  E5: n=6914 win=0.500 gross=-0.13
+  E6: n=838 win=0.504 gross=-0.31
+  E7: n=4481 win=0.503 gross=+0.09
+  E8: n=3937 win=0.491 gross=-0.02
+  validate 2022 t=0.52: n=567 win=0.503 gross=+0.05
+  validate 2022 t=0.54: n=420 win=0.488 gross=-0.54
+  validate 2022 t=0.56: n=279 win=0.473 gross=-1.06
+  validate 2022 t=0.58: n=165 win=0.491 gross=-0.33
+  validate 2022 t=0.60: n=95 win=0.516 gross=+0.69
+  validate 2022 t=0.62: n=47 win=0.478 gross=-1.10
+  validate 2022 t=0.64: n=19 win=0.474 gross=-1.05
+  validate 2022 t=0.66: n=12 win=0.667 gross=+6.67
+  validate 2022 t=0.68: n=3 win=0.667 gross=+6.67
+  validate 2022 t=0.70: n=1 win=1.000 gross=+20.00
+chosen t: 0.52
+TEST 2023-26: n=694 win=0.478 (2023-24 0.463, 2025-26 0.502) gross=-0.89 LB=-3.12 time=4.8% -> FAIL
+  info: net after spread -2.17; base rate in test 0.498
+  by pair: {'AUDUSD': (30, np.float64(0.545)), 'EURUSD': (71, np.float64(0.438)), 'GBPUSD': (115, np.float64(0.389)), 'USDCAD': (163, np.float64(0.503)), 'USDJPY': (315, np.float64(0.502))}
+  by year: {2023: (258, np.float64(0.443)), 2024: (160, np.float64(0.494)), 2025: (205, np.float64(0.543)), 2026: (71, np.float64(0.375))}
+  top features: {'atr15': 0.1241, 'mins': 0.1072, 'wd': 0.0047, 'atr_ratio': 0.0022, 'h4_er': 0.0016, 'h4_rsi': 0.0014, 'h4_s20': 0.0011, 'd1_s20': 0.0008, 'h4_adx': 0.0006, 'h1_adx': 0.0006}
+  AUC test 0.751

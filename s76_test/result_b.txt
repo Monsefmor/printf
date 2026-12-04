@@ -1,0 +1,17 @@
+  validate 2022 t=0.52: n=1254 win=0.500 gross=+0.00
+  validate 2022 t=0.54: n=1225 win=0.502 gross=+0.05
+  validate 2022 t=0.56: n=1100 win=0.524 gross=+0.75
+  validate 2022 t=0.58: n=903 win=0.518 gross=+0.55
+  validate 2022 t=0.60: n=693 win=0.483 gross=-0.38
+  validate 2022 t=0.62: n=489 win=0.488 gross=-0.39
+  validate 2022 t=0.64: n=340 win=0.524 gross=+0.52
+  validate 2022 t=0.66: n=221 win=0.506 gross=-0.06
+  validate 2022 t=0.68: n=150 win=0.504 gross=-0.12
+  validate 2022 t=0.70: n=94 win=0.486 gross=-0.61
+chosen t: 0.64
+TEST 2023-26: n=594 win=0.543 (2023-24 0.521, 2025-26 0.566) gross=+1.31 LB=-0.56 time=53.2% -> FAIL
+  info: net after spread +0.07; base rate in test 0.498
+  by pair: {'AUDUSD': (117, np.float64(0.48)), 'EURUSD': (119, np.float64(0.61)), 'GBPUSD': (93, np.float64(0.451)), 'USDCAD': (135, np.float64(0.547)), 'USDJPY': (130, np.float64(0.57))}
+  by year: {2023: (126, np.float64(0.492)), 2024: (162, np.float64(0.544)), 2025: (124, np.float64(0.667)), 2026: (182, np.float64(0.487))}
+  top features: {'h4_s20': 0.005, 'h4_er': 0.0039, 'atr15': 0.0033, 'd1_dev': 0.0032, 'h1_adx': 0.0025, 'behind': 0.0019, 'd20': 0.0019, 'mins': 0.0012, 'macdh': 0.0011, 'ret4': 0.001}
+  AUC test 0.503
