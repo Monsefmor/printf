@@ -1,0 +1,9 @@
+B0 D1        T20: n=8539 gross=-0.12 net=-1.36 win=39% stop=40% | A -1.58 B -1.21 | LB -2.00 | FAIL
+B0 D1        T30: n=8539 gross=+0.04 net=-1.20 win=25% stop=43% | A -1.35 B -1.09 | LB -2.05 | FAIL
+B0 D1        TT: n=8539 gross=+0.32 net=-0.93 win=0% stop=45% | A -1.33 B -0.63 | LB -1.93 | FAIL
+B1 D1+H4     T20: n=4877 gross=-0.07 net=-1.31 win=40% stop=40% | A -1.57 B -1.12 | LB -2.23 | FAIL
+B1 D1+H4     T30: n=4877 gross=+0.16 net=-1.08 win=25% stop=43% | A -1.21 B -0.99 | LB -2.16 | FAIL
+B1 D1+H4     TT: n=4877 gross=+0.31 net=-0.93 win=0% stop=46% | A -1.29 B -0.68 | LB -2.38 | FAIL
+C0 opposite  T20: n=8539 gross=-0.15 net=-1.39 win=39% stop=40% | A -1.16 B -1.55 | LB -2.12 | FAIL
+C0 opposite  T30: n=8539 gross=+0.26 net=-0.98 win=26% stop=43% | A -0.61 B -1.25 | LB -1.81 | FAIL
+C0 opposite  TT: n=8539 gross=+0.56 net=-0.68 win=0% stop=45% | A +0.24 B -1.34 | LB -1.72 | FAIL
