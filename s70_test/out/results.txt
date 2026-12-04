@@ -1,0 +1,6 @@
+V0: n=3157 pips/trade=-1.40 R=-0.112 win=22.4% time-exit=16.4% avg stop=14.6p | P1 +nan P2 -1.45 P3 -1.37 | 99% LB -2.30 | REF
+V1: n=3157 pips/trade=-1.59 R=-0.127 win=6.0% time-exit=59.0% avg stop=14.6p | P1 +nan P2 -1.52 P3 -1.65 | 99% LB -2.19 | FAIL
+V2: n=3610 pips/trade=-1.59 R=-0.104 win=3.1% time-exit=70.0% avg stop=17.6p | P1 +nan P2 -1.70 P3 -1.51 | 99% LB -2.24 | FAIL
+V3: n=3610 pips/trade=-1.50 R=-0.035 win=0.3% time-exit=97.5% avg stop=50.2p | P1 +nan P2 -1.68 P3 -1.36 | 99% LB -2.33 | FAIL
+V4: n=3610 pips/trade=-1.23 R=-0.028 win=2.3% time-exit=77.9% avg stop=50.2p | P1 +nan P2 -2.40 P3 -0.40 | 99% LB -3.03 | FAIL
+stop hunt (V0 stop-outs where price later reached the target before 16:30 NY): 21.3% of 1931

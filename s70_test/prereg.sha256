@@ -1,0 +1,9 @@
+a05960eda5a548d8170182c33e94491a5e5bfffe1fd8e62cf18c86182a829cb3  prereg.md
+dc0a987e1718869c50cb679d29d43f650ccc858a10a217b490b6c1d173158fb7  s70.py
+58e4057e72a7beb74ca4546d8fd387e8716f7314dcbf0ab9fbca9b4bfc0cfc61  analyze.py
+60062693ea37352ea1e12e83f908d5821aac0ffdd72e5cdeeccf5641ebfaf641  /tmp/claude-0/-home-user-printf/08d4fd5b-2ca7-5a8f-ae40-08215e59a598/scratchpad/s70/prereg.md
+# A1 code (loader only), before results:
+11f8e5c3f821a09666e796466ad241e0c5b3f2ca76f8fe27f1b1cc92f7c3bb75  s70.py
+58e4057e72a7beb74ca4546d8fd387e8716f7314dcbf0ab9fbca9b4bfc0cfc61  analyze.py
+# bug fix (skip signals whose 16:30 NY exit is beyond the data end), before results:
+a7006d8df3aae98d7205c1ed4e4d72772b910b92dd1fd7ec2d0b1bce59e108e6  s70.py
