@@ -1,0 +1,5 @@
+R1 pullback+H1 back: n=1388 trades/day=1.49 pips/trade=-1.58 R=-0.082 win=8.5% | A -1.76 B -1.44 | LB -3.31 | FAIL
+R2 pullback: n=3713 trades/day=2.42 pips/trade=-1.45 R=-0.087 win=10.6% | A -1.48 B -1.44 | LB -2.58 | FAIL
+R3 all aligned: n=3058 trades/day=2.16 pips/trade=-1.67 R=-0.091 win=7.4% | A -1.95 B -1.48 | LB -2.93 | FAIL
+ML (test 2024-26): n=523 trades/day=1.32 pips/trade=-1.13 R=-0.066 win=5.2% | 2024 +0.69 2025-26 -1.92 | LB -3.83 | FAIL
+all candidates, test set, no filter: pips/trade -1.42
