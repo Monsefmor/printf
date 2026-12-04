@@ -1,0 +1,4 @@
+V1 D1+H4: n=4504 pips/trade=-1.64 R=-0.076 win=6.7% stop=32.2% | A -1.73 B -1.58 | LB -2.63 | FAIL
+   by pair: {'AUDUSD': {'count': 956, 'mean': -1.73}, 'EURUSD': {'count': 916, 'mean': -1.13}, 'GBPUSD': {'count': 851, 'mean': -1.41}, 'USDCAD': {'count': 910, 'mean': -2.85}, 'USDJPY': {'count': 871, 'mean': -1.05}}
+V2 R5: n=2193 pips/trade=-1.16 R=-0.056 win=7.7% stop=33.7% | A -1.47 B -0.95 | LB -2.56 | FAIL
+   by pair: {'AUDUSD': {'count': 472, 'mean': -1.29}, 'EURUSD': {'count': 429, 'mean': -0.91}, 'GBPUSD': {'count': 425, 'mean': -0.22}, 'USDCAD': {'count': 457, 'mean': -1.33}, 'USDJPY': {'count': 410, 'mean': -2.07}}
