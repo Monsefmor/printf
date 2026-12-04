@@ -1,0 +1,10 @@
+pair-days per year: {2020: 859, 2021: 972, 2022: 1000, 2023: 938, 2024: 1001, 2025: 1022, 2026: 960}
+validate 2022 y_T20: n=624 net=+0.05
+validate 2022 y_T30: n=661 net=-0.89
+validate 2022 y_TT: n=697 net=-0.28
+chosen exit: y_T20
+TEST 2023-26 y_T20: n=2224 net=-1.60 | 2023-24 -1.67 | 2025-26 -1.53 | LB -2.92 -> FAIL
+by year: {2023: {'count': 492, 'mean': -1.63}, 2024: {'count': 584, 'mean': -1.7}, 2025: {'count': 569, 'mean': -1.35}, 2026: {'count': 579, 'mean': -1.7}}
+by pair: {'AUDUSD': {'count': 472, 'mean': -1.46}, 'EURUSD': {'count': 475, 'mean': -0.84}, 'GBPUSD': {'count': 425, 'mean': -2.31}, 'USDCAD': {'count': 417, 'mean': -2.18}, 'USDJPY': {'count': 435, 'mean': -1.31}}
+reference, every pair-day both directions in test: net -1.38
+top features on test: {'lon': 0.006, 'pdret': 0.005, 'wd': 0.004, 'H4_slope': 0.003, 'pdcl': 0.003, 'opn': 0.003, 'H4_adx': 0.0, 'fE4': 0.0, 'H4_er': 0.0, 'D1_st': 0.0}
