@@ -1,0 +1,12 @@
+== S80 primary: same-day exit 16:30 NY, closes 08/12/16 UTC
+A 2020-22                      n  983 win 37.8% avgW 2.43$ avgL -1.62$ E -0.086$ -0.043R PF 0.91 tot   -84.7$ DD 175.9$ ( 88%) LB -0.162 | T 19% S 50% time 32% hold med 3.5h max 14h
+B 2023-26                      n 1144 win 44.8% avgW 1.88$ avgL -1.43$ E +0.058$ +0.032R PF 1.07 tot   +66.4$ DD  69.4$ ( 35%) LB -0.084 | T 15% S 40% time 45% hold med 4.5h max 14h
+B 2023-24                      n  580 win 44.3% avgW 1.90$ avgL -1.44$ E +0.041$ +0.024R PF 1.05 tot   +23.7$ DD  67.7$ ( 34%) LB -0.136 | T 16% S 40% time 44% hold med 4.5h max 14h
+B 2025-26                      n  564 win 45.4% avgW 1.87$ avgL -1.41$ E +0.076$ +0.040R PF 1.10 tot   +42.7$ DD  48.4$ ( 24%) LB -0.130 | T 15% S 40% time 45% hold med 4.5h max 14h
+B close 08:00 only             n  334 win 41.3% avgW 2.58$ avgL -1.63$ E +0.110$ +0.058R PF 1.11 tot   +36.7$ DD  40.6$ ( 20%) LB -0.155 | T 24% S 53% time 23% hold med 5.2h max 14h
+B close 12:00 only             n  283 win 41.0% avgW 2.33$ avgL -1.61$ E +0.007$ +0.000R PF 1.01 tot    +2.1$ DD  37.8$ ( 19%) LB -0.227 | T 22% S 53% time 25% hold med 2.2h max 10h
+B close 16:00 only             n  527 win 49.1% avgW 1.31$ avgL -1.16$ E +0.052$ +0.032R PF 1.09 tot   +27.6$ DD  33.5$ ( 17%) LB -0.109 | T 7% S 24% time 69% hold med 4.5h max 6h
+== reference (not selectable)
+B day-exit incl 20:00          n 1342 win 44.4% avgW 1.70$ avgL -1.28$ E +0.047$ +0.025R PF 1.07 tot   +62.8$ DD  73.0$ ( 36%) LB -0.077 | T 13% S 35% time 52% hold med 4.0h max 14h
+B v6.43 hold <=10 days         n 1261 win 34.3% avgW 3.47$ avgL -1.75$ E +0.041$ +0.023R PF 1.04 tot   +51.5$ DD 122.7$ ( 61%) LB -0.110 | T 34% S 66% time 0% hold med 7.2h max 217h
+EDGE: NO
