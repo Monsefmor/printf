@@ -1,0 +1,38 @@
+== BASE RULE (no ML), one trade at a time, 2 losses/day cap
+RR1.5 A 2020-22                    n  542 win  46.5% avgW  1.32$ avgL  -1.23$ E -0.045$ -0.028R PF 0.93 total  -24.37$ maxDD 68.38$ (34.2%) LB -0.145
+RR1.5 B 2023-26                    n 1004 win  40.9% avgW  1.22$ avgL  -1.07$ E -0.132$ -0.093R PF 0.79 total -132.45$ maxDD 148.21$ (74.1%) LB -0.176
+RR1.5 B 2023-24                    n  472 win  41.3% avgW  1.21$ avgL  -1.16$ E -0.179$ -0.115R PF 0.74 total  -84.52$ maxDD 94.87$ (47.4%) LB -0.232
+RR1.5 B 2025-26                    n  532 win  40.6% avgW  1.23$ avgL  -0.99$ E -0.090$ -0.073R PF 0.85 total  -47.93$ maxDD 58.20$ (29.1%) LB -0.185
+RR1.5 B spread x1.5                n  943 win  38.0% avgW  1.19$ avgL  -1.03$ E -0.189$ -0.136R PF 0.70 total -178.16$ maxDD 190.15$ (95.1%) LB -0.218
+RR1.5 B London 07-11:45            n  662 win  39.0% avgW  1.18$ avgL  -1.06$ E -0.187$ -0.129R PF 0.71 total -123.67$ maxDD 137.92$ (69.0%) LB -0.229
+RR1.5 B NY 12-16:45                n  431 win  43.4% avgW  1.27$ avgL  -1.13$ E -0.091$ -0.065R PF 0.86 total  -39.40$ maxDD 52.98$ (26.5%) LB -0.194
+RR2.0 A 2020-22                    n  538 win  44.6% avgW  1.38$ avgL  -1.22$ E -0.061$ -0.041R PF 0.91 total  -33.07$ maxDD 77.25$ (38.6%) LB -0.163
+RR2.0 B 2023-26                    n  993 win  39.8% avgW  1.26$ avgL  -1.07$ E -0.142$ -0.097R PF 0.78 total -141.39$ maxDD 156.86$ (78.4%) LB -0.182
+RR2.0 B 2023-24                    n  468 win  40.6% avgW  1.23$ avgL  -1.15$ E -0.184$ -0.119R PF 0.73 total  -86.31$ maxDD 95.02$ (47.5%) LB -0.244
+RR2.0 B 2025-26                    n  525 win  39.0% avgW  1.29$ avgL  -1.00$ E -0.105$ -0.077R PF 0.83 total  -55.07$ maxDD 67.52$ (33.8%) LB -0.198
+RR2.0 B spread x1.5                n  935 win  37.1% avgW  1.24$ avgL  -1.03$ E -0.189$ -0.136R PF 0.71 total -176.35$ maxDD 192.99$ (96.5%) LB -0.219
+RR2.0 B London 07-11:45            n  656 win  38.1% avgW  1.21$ avgL  -1.05$ E -0.189$ -0.131R PF 0.71 total -124.13$ maxDD 139.06$ (69.5%) LB -0.233
+RR2.0 B NY 12-16:45                n  429 win  42.2% avgW  1.33$ avgL  -1.14$ E -0.097$ -0.063R PF 0.85 total  -41.75$ maxDD 52.45$ (26.2%) LB -0.200
+
+== ML FILTER, walk-forward, 30-day embargo
+RR1.5 2022: train n 685 AUC in-sample 0.948 | test n 187 AUC out-of-sample 0.562 | base win 0.305 | taken 13 (thr 0.430)
+RR1.5 2023: train n 907 AUC in-sample 0.923 | test n 309 AUC out-of-sample 0.608 | base win 0.155 | taken 19 (thr 0.430)
+RR1.5 2024: train n 1194 AUC in-sample 0.925 | test n 595 AUC out-of-sample 0.528 | base win 0.121 | taken 4 (thr 0.430)
+RR1.5 2025: train n 1776 AUC in-sample 0.896 | test n 422 AUC out-of-sample 0.559 | base win 0.152 | taken 4 (thr 0.430)
+RR1.5 2026: train n 2167 AUC in-sample 0.888 | test n 623 AUC out-of-sample 0.621 | base win 0.154 | taken 3 (thr 0.430)
+RR1.5 ML 2022 (selection)          n   11 win  45.5% avgW  1.51$ avgL  -1.33$ E -0.039$ +0.014R PF 0.95 total   -0.43$ maxDD  5.57$ ( 2.8%) LB -1.014
+RR1.5 ML 2023-26                   n   29 win  34.5% avgW  1.63$ avgL  -1.12$ E -0.174$ -0.122R PF 0.76 total   -5.04$ maxDD  9.51$ ( 4.8%) LB -0.626
+RR1.5 ML 2023-24                   n   22 win  27.3% avgW  1.45$ avgL  -1.19$ E -0.469$ -0.322R PF 0.46 total  -10.32$ maxDD  9.51$ ( 4.8%) LB -0.815
+RR1.5 ML 2025-26                   n    7 win  57.1% avgW  1.90$ avgL  -0.77$ E +0.755$ +0.506R PF 3.28 total   +5.28$ maxDD  2.31$ ( 1.2%) LB -0.668
+RR2.0 2022: train n 685 AUC in-sample 0.993 | test n 187 AUC out-of-sample 0.523 | base win 0.187 | taken 1 (thr 0.363)
+RR2.0 2023: train n 907 AUC in-sample 0.987 | test n 309 AUC out-of-sample 0.625 | base win 0.110 | taken 8 (thr 0.363)
+RR2.0 2024: train n 1194 AUC in-sample 0.969 | test n 595 AUC out-of-sample 0.559 | base win 0.064 | taken 5 (thr 0.363)
+RR2.0 2025: train n 1776 AUC in-sample 0.958 | test n 422 AUC out-of-sample 0.555 | base win 0.090 | taken 6 (thr 0.363)
+RR2.0 2026: train n 2167 AUC in-sample 0.945 | test n 623 AUC out-of-sample 0.628 | base win 0.091 | taken 1 (thr 0.363)
+RR2.0 ML 2022 (selection)          n    1 win 100.0% avgW  2.84$ avgL    nan$ E +2.841$ +2.000R PF  inf total   +2.84$ maxDD  0.00$ ( 0.0%) LB +nan
+RR2.0 ML 2023-26                   n   20 win  35.0% avgW  2.11$ avgL  -0.98$ E +0.101$ +0.056R PF 1.16 total   +2.02$ maxDD  4.78$ ( 2.4%) LB -0.664
+RR2.0 ML 2023-24                   n   13 win  38.5% avgW  1.88$ avgL  -0.84$ E +0.205$ +0.115R PF 1.40 total   +2.67$ maxDD  3.11$ ( 1.6%) LB -0.786
+RR2.0 ML 2025-26                   n    7 win  28.6% avgW  2.67$ avgL  -1.20$ E -0.093$ -0.055R PF 0.89 total   -0.65$ maxDD  4.78$ ( 2.4%) LB -1.014
+
+SELECTED RR2.0 (2022 OOS mean R +2.000); 2023-26: n 20 R +0.056 LB -0.664 23-24 +0.115 25-26 -0.055 PF 1.16 | base -0.097
+VERDICT: FAIL
