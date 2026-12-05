@@ -1,0 +1,13 @@
+base A n  525 R -0.007 tot   -21.0$ DD  66.9$ | base-trades dropped   0 their R +nan
+base B n  617 R +0.000 tot    +7.9$ DD  47.3$ | base-trades dropped   0 their R +nan
+D    A n  524 R -0.005 tot   -19.0$ DD  64.9$ | base-trades dropped   1 their R -1.010
+D    B n  617 R +0.000 tot    +7.9$ DD  47.3$ | base-trades dropped   0 their R +nan
+W    A n  522 R -0.002 tot   -15.8$ DD  61.7$ | base-trades dropped   3 their R -0.870
+W    B n  617 R +0.000 tot    +7.9$ DD  47.3$ | base-trades dropped   0 their R +nan
+DW   A n  521 R +0.000 tot   -13.7$ DD  59.7$ | base-trades dropped   4 their R -0.905
+DW   B n  617 R +0.000 tot    +7.9$ DD  47.3$ | base-trades dropped   0 their R +nan
+A days with realized <= -4$: 9 of 428 | worst day -6.06 | trades/day max 3
+B days with realized <= -4$: 5 of 529 | worst day -4.41 | trades/day max 3
+--- per-pair (rule + learning) ---
+A n 788 R -0.048 | learning-type extra n 263 R -0.13 | days <= -4$: 35 of 428 worst -7.63 DD 154.2
+B n 991 R 0.027 | learning-type extra n 374 R 0.069 | days <= -4$: 46 of 529 worst -9.05 DD 66.3
