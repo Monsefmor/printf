@@ -1,0 +1,72 @@
+ALL A 2020-22                      n 1105 gross -0.006R net -0.042R win(net) 38.5% stop 48.7% target 17.7%
+ALL B 2023-26                      n 1344 gross +0.056R net +0.015R win(net) 44.6% stop 39.5% target 14.6%
+
+-- break size beyond 20-candle level /ATR4  (cuts from A: 0.26, 0.62)
+  A low                                n  369 gross -0.053R net -0.087R win(net) 36.6% stop 52.0% target 17.3%
+  B low                                n  474 gross -0.002R net -0.041R win(net) 42.0% stop 44.3% target 13.9%
+  A mid                                n  368 gross -0.002R net -0.040R win(net) 38.9% stop 45.1% target 15.8%
+  B mid                                n  417 gross +0.069R net +0.028R win(net) 45.8% stop 39.1% target 14.6%
+  A high                               n  368 gross +0.036R net +0.000R win(net) 39.9% stop 48.9% target 20.1%
+  B high                               n  453 gross +0.104R net +0.061R win(net) 46.1% stop 34.9% target 15.2%
+
+-- signal H4 candle range /ATR4  (cuts from A: 1.23, 1.69)
+  A low                                n  369 gross -0.100R net -0.131R win(net) 33.3% stop 58.5% target 18.4%
+  B low                                n  482 gross +0.008R net -0.030R win(net) 41.7% stop 47.1% target 16.2%
+  A mid                                n  368 gross +0.056R net +0.018R win(net) 41.0% stop 44.3% target 18.8%
+  B mid                                n  384 gross +0.025R net -0.016R win(net) 42.7% stop 40.4% target 14.1%
+  A high                               n  368 gross +0.025R net -0.013R win(net) 41.0% stop 43.2% target 16.0%
+  B high                               n  478 gross +0.129R net +0.084R win(net) 49.0% stop 31.2% target 13.4%
+
+-- distance from H4 EMA20 /ATR4  (cuts from A: 2.10, 2.78)
+  A low                                n  369 gross -0.001R net -0.039R win(net) 36.9% stop 48.0% target 18.4%
+  B low                                n  486 gross +0.114R net +0.072R win(net) 47.1% stop 37.0% target 15.6%
+  A mid                                n  368 gross -0.113R net -0.148R win(net) 36.4% stop 50.3% target 12.5%
+  B mid                                n  474 gross +0.029R net -0.012R win(net) 43.7% stop 39.7% target 13.5%
+  A high                               n  368 gross +0.095R net +0.060R win(net) 42.1% stop 47.8% target 22.3%
+  B high                               n  384 gross +0.016R net -0.024R win(net) 42.4% stop 42.4% target 14.6%
+
+-- room to prev-day high/low /ATR1 (in trade dir)  (cuts from A: -2.60, -1.31)
+  A low                                n  369 gross +0.027R net -0.011R win(net) 41.5% stop 43.6% target 15.4%
+  B low                                n  449 gross +0.069R net +0.026R win(net) 45.4% stop 35.4% target 12.7%
+  A mid                                n  368 gross +0.074R net +0.037R win(net) 41.3% stop 46.7% target 19.8%
+  B mid                                n  450 gross +0.094R net +0.051R win(net) 45.6% stop 37.3% target 16.7%
+  A high                               n  368 gross -0.120R net -0.153R win(net) 32.6% stop 55.7% target 17.9%
+  B high                               n  445 gross +0.004R net -0.034R win(net) 42.7% stop 45.8% target 14.4%
+
+-- M15 run last 4h /ATR15 (in dir)  (cuts from A: 2.44, 3.98)
+  A low                                n  369 gross +0.005R net -0.031R win(net) 39.3% stop 48.2% target 17.1%
+  B low                                n  458 gross -0.013R net -0.051R win(net) 42.4% stop 44.8% target 14.2%
+  A mid                                n  368 gross -0.041R net -0.077R win(net) 36.7% stop 50.3% target 17.7%
+  B mid                                n  415 gross +0.071R net +0.029R win(net) 45.3% stop 38.3% target 14.0%
+  A high                               n  368 gross +0.017R net -0.018R win(net) 39.4% stop 47.6% target 18.5%
+  B high                               n  471 gross +0.110R net +0.066R win(net) 46.1% stop 35.5% target 15.5%
+
+-- hours left to 16:30 NY  (cuts from A: 5.50, 9.50)
+  A low                                n  441 gross -0.046R net -0.089R win(net) 39.9% stop 34.2% target  7.5%
+  B low                                n  612 gross +0.068R net +0.018R win(net) 48.4% stop 23.7% target  6.0%
+  A mid                                n  348 gross -0.025R net -0.056R win(net) 37.1% stop 58.0% target 21.6%
+  B mid                                n  398 gross +0.007R net -0.027R win(net) 41.5% stop 52.5% target 20.1%
+  A high                               n  316 gross +0.068R net +0.037R win(net) 38.0% stop 58.5% target 27.8%
+  B high                               n  334 gross +0.092R net +0.058R win(net) 41.3% stop 53.0% target 23.7%
+
+stopped trades: 1069; price later reached the ORIGINAL target the same day: 11.1%
+losers (stop) median MFE before stop: 6.5 pips; share that were +10 pips first: 36.7%; +20 first: 15.0%
+time exits: 988, median MFE 16.7 pips, median MAE 8.5
+gross at 16:30 NY if held from entry regardless of stop/target (pips): A 0.93 B 2.55
+A room <0 (already beyond prev-day extreme):                                    n 1105 gross -0.006R net -0.042R win(net) 38.5% stop 48.7% target 17.7%
+A room 0-40 pips (obstacle before target)   :                                    n    0 gross +nanR net +nanR win(net)  nan% stop  nan% target  nan%
+A room >=40 pips (clear path)               :                                    n    0 gross +nanR net +nanR win(net)  nan% stop  nan% target  nan%
+B room <0 (already beyond prev-day extreme):                                    n 1344 gross +0.056R net +0.015R win(net) 44.6% stop 39.5% target 14.6%
+B room 0-40 pips (obstacle before target)   :                                    n    0 gross +nanR net +nanR win(net)  nan% stop  nan% target  nan%
+B room >=40 pips (clear path)               :                                    n    0 gross +nanR net +nanR win(net)  nan% stop  nan% target  nan%
+
+examples: 8 latest stopped trades
+  pair                      time  d      e  f_brk  f_rng  room_p   mfe  tgt_after_stop
+GBPUSD 2026-11-04 08:00:00+00:00  1   1.35   0.10   1.45  -42.60 26.90           False
+USDCAD 2026-11-10 16:00:00+00:00  1   1.42   1.99   2.70  -60.30 11.60           False
+GBPUSD 2026-11-16 08:00:00+00:00 -1   1.32   0.05   0.74   -4.30  3.10           False
+USDCAD 2026-11-18 08:00:00+00:00  1   1.43   0.27   0.98   -5.40  8.90           False
+EURUSD 2026-11-18 12:00:00+00:00 -1   1.10   0.24   0.84   -5.20  8.30           False
+USDJPY 2026-11-19 12:00:00+00:00  1 159.92   0.16   0.87  -27.37  5.74           False
+AUDUSD 2026-11-25 08:00:00+00:00 -1   0.66   1.11   1.75  -55.30  7.20           False
+USDJPY 2026-12-02 12:00:00+00:00  1 161.43   1.68   2.13  -50.92  0.35           False
