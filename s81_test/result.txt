@@ -1,0 +1,26 @@
+EURUSD 472
+GBPUSD 976
+USDJPY 1484
+AUDUSD 1948
+USDCAD 2449
+candidates 2449 target-hit rate 0.16
+== BASE (S80 rule, no ML)
+base A 2020-22               n  979 win 37.9% avgW 2.44$ avgL -1.62$ E -0.084$ -0.042R PF 0.92 tot   -82.1$ DD 175.8$ ( 88%) LB -0.157 TP-hit 19%
+base B 2023-26               n 1144 win 44.8% avgW 1.88$ avgL -1.43$ E +0.058$ +0.032R PF 1.07 tot   +66.4$ DD  69.4$ ( 35%) LB -0.073 TP-hit 15%
+base B 2023-24               n  580 win 44.3% avgW 1.90$ avgL -1.44$ E +0.041$ +0.024R PF 1.05 tot   +23.7$ DD  67.7$ ( 34%) LB -0.118 TP-hit 16%
+base B 2025-26               n  564 win 45.4% avgW 1.87$ avgL -1.41$ E +0.076$ +0.040R PF 1.10 tot   +42.7$ DD  51.3$ ( 26%) LB -0.126 TP-hit 15%
+base B spread x1.5           n 1144 win 43.4% avgW 1.88$ avgL -1.44$ E +0.001$ -0.001R PF 1.00 tot    +1.5$ DD  84.9$ ( 42%) LB -0.105 TP-hit 15%
+== ML walk-forward (30-day embargo)
+2022: train 700 AUC in 0.776 | test 385 AUC out 0.656 | thr 0.131 taken 238 | TP-hit taken 0.303 vs skipped 0.116
+2023: train 1088 AUC in 0.788 | test 329 AUC out 0.748 | thr 0.163 taken 126 | TP-hit taken 0.302 vs skipped 0.089
+2024: train 1406 AUC in 0.785 | test 338 AUC out 0.693 | thr 0.171 taken 143 | TP-hit taken 0.210 vs skipped 0.072
+2025: train 1741 AUC in 0.784 | test 350 AUC out 0.751 | thr 0.161 taken 169 | TP-hit taken 0.243 vs skipped 0.055
+2026: train 2079 AUC in 0.784 | test 327 AUC out 0.675 | thr 0.154 taken 102 | TP-hit taken 0.225 vs skipped 0.098
+ML 2022                      n  221 win 38.9% avgW 3.17$ avgL -1.77$ E +0.150$ +0.097R PF 1.14 tot   +33.1$ DD  35.8$ ( 18%) LB -0.165 TP-hit 32%
+ML B 2023-26                 n  487 win 37.6% avgW 2.79$ avgL -1.61$ E +0.039$ +0.014R PF 1.04 tot   +19.0$ DD  46.0$ ( 23%) LB -0.167 TP-hit 25%
+ML B 2023-24                 n  243 win 36.6% avgW 2.85$ avgL -1.63$ E +0.007$ -0.002R PF 1.01 tot    +1.8$ DD  44.4$ ( 22%) LB -0.253 TP-hit 26%
+ML B 2025-26                 n  244 win 38.5% avgW 2.73$ avgL -1.59$ E +0.071$ +0.031R PF 1.07 tot   +17.2$ DD  38.7$ ( 19%) LB -0.244 TP-hit 24%
+ML B spread x1.5             n  487 win 37.0% avgW 2.76$ avgL -1.61$ E +0.005$ -0.005R PF 1.00 tot    +2.3$ DD  58.3$ ( 29%) LB -0.185 TP-hit 25%
+ML-rejected B (info)         n  730 win 50.3% avgW 1.38$ avgL -1.29$ E +0.056$ +0.039R PF 1.09 tot   +41.1$ DD  41.6$ ( 21%) LB -0.076 TP-hit 8%
+AUC gap mean +0.079; base B +0.032
+VERDICT: FAIL
